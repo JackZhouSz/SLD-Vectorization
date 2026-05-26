@@ -107,7 +107,7 @@ If you used this code, please consider citing our work:
 ```
 @article{Magne:SLDvectorization:2025,
 title = {Single-Line Drawing Vectorization},
-author = {Tanguy Magme and Olga Sorkine-Hornung},
+author = {Tanguy Magne and Olga Sorkine-Hornung},
 journal = {Computer Graphics Forum (proceedings of Pacific Graphics 2025)},
 volume = {44},
 number = {7},
